@@ -1,0 +1,17 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local environment & signing secrets (NEVER commit)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
